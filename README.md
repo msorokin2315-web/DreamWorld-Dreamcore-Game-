@@ -1,4 +1,4 @@
-![Banner](/assets/Dreamworld Banner.png)
+![Dreamworld Banner](Dreamworld%20Banner.png)
 
 # DreamWorld-Dreamcore-Game-
 Моя игра - DreamWorld (Dreamcore Game) - в стиле weirdcore, dreamcore, kidcore.
