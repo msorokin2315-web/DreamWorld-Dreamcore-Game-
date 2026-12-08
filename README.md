@@ -1,3 +1,4 @@
+
 # DreamWorld
 
 **Dreamcore Game в стиле weirdcore, dreamcore и kidcore.**
@@ -11,6 +12,8 @@ DreamWorld — это атмосферная игра, которая перен
 Проект создаётся на **Godot 4.4**. В планах — сделать DreamWorld одной из самых ярких игр в жанре dreamcore.
 
 Если вам понравился проект, вступите в нашу группу в MAX чтобы отслеживать разработку: https://max.ru/join/YmyikL_J8INSJa2noSG67Q3ZqZTHrZk4Ijy-vdhD2AA
+
+https://github.com/user-attachments/assets/33eac380-4930-4ff5-aa28-e3eac419ef7c
 
 ## Что уже есть в игре
 
